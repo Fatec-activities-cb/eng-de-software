@@ -1,0 +1,29 @@
+*.aux
+*.idx
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Artefatos de compilação LaTeX
+*.lof
+*.loq
+*.lot
+*.bbl
+*.blg
+*_tmp.*
+
+# Extração/zip da apresentação ODP
+totem_autoatendimento_final/
+totem_autoatendimento_final.zip
+META-INF/
+Pictures/
+content.xml
+meta.xml
+mimetype
+styles.xml
+
+# Cópias na raiz (já versionadas em documentos/ e final/)
+/formulario2.csv
+/diagrama_aula.png
+/imagens/
